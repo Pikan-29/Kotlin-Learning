@@ -7,8 +7,14 @@ fun main() {
     val user2 = User("Pikan")
     println("User Name: ${user2.name} ")
     println("User Age: ${user2.age} ")
+
+
 }
 
 class User(var name: String, var age: Int) {
     constructor(name: String) : this(name, 18)
-} 
+
+
+
+
+}
